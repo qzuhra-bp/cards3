@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(181, 179, 179);
+    padding: 0px;
+    margin: 0px;
+}
+.card{
+    width: 510px;
+    height: 300px;
+    border: 1px solid rgba(0, 0, 0, 0.238);
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.133) ;
+    background-color: rgb(252, 248, 238);
+    border-radius: 16px;
+    
+}
+.close{
+    display: flex;
+    justify-content: end;
+
+    
+}
+span{
+    width: 24px;
+    height: 24px;
+    background-color: rgb(221, 222, 224);
+    padding:13px 10px;
+    border-radius: 60px;
+}
+.cryjok{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+    top: -30px;
+    
+}
+.spr{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.spr :hover{
+    cursor: pointer;
+   
+}
